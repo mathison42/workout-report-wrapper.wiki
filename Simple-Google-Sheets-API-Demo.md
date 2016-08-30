@@ -17,4 +17,4 @@ This is a quick guide to running your own Google Sheets API post and get command
 
 5) Build with `gradle build`
 
-6) Run with `gradle -q run`
+6) Run with `gradle runner`
