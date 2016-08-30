@@ -9,4 +9,4 @@ In addition, this project is also a learning experience to better grasp other as
 
 
 ### Simple Google Sheets API Demo
-For those wanting to get their feet wet with Google Sheet's API I've created a short demo based on (Google Sheets API Java Quickstart)[https://developers.google.com/sheets/quickstart/java] guide. I've taken the main SheetsQuickstart.java code, placed it into its own Groovy file, and attached a Runner script to make quick post and get calls. I've tried to keep the steps well outlined and as as simple as possible. All modifiable variables are at the top of the Runner.groovy so you can use your own data and Google Sheet.
+For those wanting to get their feet wet with Google Sheet's API, I've created a short Groovy demo based on [Google Sheets API Java Quickstart](https://developers.google.com/sheets/quickstart/java) guide. I've taken the main SheetsQuickstart.java code, placed it into its own Groovy file, and attached a Runner script to make quick post and get calls. I've tried to keep the steps well outlined and as as simple as possible. All modifiable variables are at the top of the Runner.groovy so you can use your own data and Google Sheet.
